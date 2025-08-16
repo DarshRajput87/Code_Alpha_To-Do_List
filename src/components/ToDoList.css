@@ -1,0 +1,79 @@
+/* components/ToDoList.css */
+.todo-container {
+  max-width: 400px;
+  margin: 2em auto;
+  padding: 2em;
+  background: #e0f7fa;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(44,62,80,0.14);
+  text-align: center;
+  color: #2c3e50;
+}
+
+.todo-container h2 {
+  color: #2980b9;
+}
+
+form {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 2em;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.7em;
+  border-radius: 8px;
+  border: 1px solid #74b9ff;
+}
+
+button {
+  padding: 0.7em 1em;
+  border-radius: 8px;
+  border: none;
+  background: #2980b9;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #74b9ff;
+  color: #2980b9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #f4f6fc;
+  margin-bottom: 1em;
+  border-radius: 10px;
+  padding: 0.7em 1em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  justify-content: space-between;
+}
+
+li.done span {
+  text-decoration: line-through;
+  color: #95a5a6;
+  cursor: pointer;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+  cursor: pointer;
+}
+
+li input[type="text"] {
+  padding: 0.4em;
+  border: 1px solid #2c3e50;
+  border-radius: 7px;
+  width: 70%;
+}
